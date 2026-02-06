@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="panel.css" />
+</head>
+<body>
+  <header id="header">
+    <span id="title"></span>
+    <a id="open-link" target="_blank" rel="noopener" title="Open in Google Maps">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/>
+        <polyline points="15 3 21 3 21 9"/>
+        <line x1="10" y1="14" x2="21" y2="3"/>
+      </svg>
+    </a>
+  </header>
+  <div id="map-wrap">
+    <iframe id="map" allowfullscreen loading="eager"></iframe>
+  </div>
+  <script src="panel.js"></script>
+</body>
+</html>
